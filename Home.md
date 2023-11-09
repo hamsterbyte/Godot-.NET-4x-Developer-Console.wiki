@@ -4,8 +4,7 @@ This is an implementation of a developer console in Godot 4.0+ .NET using C#. Th
 
 This system uses *reflection* to gather all methods decorated with the [ConsoleCommand] attribute.
 
-## License
-#### MIT License
+## MIT License
 Copyright © 2023 hamsterbyte
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
